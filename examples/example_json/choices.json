@@ -1,113 +1,113 @@
 {
     "aquatic_type": {
-        "floodplain": "Floodplain (overflow/oxbow)",
-        "forested": "Forested wetland",
-        "herbaceous": "Herbaceous wetland",
-        "open": "Open water",
-        "peatland": "Peatland (acidic fen or bog)",
-        "shrub": "Shrub wetland",
-        "stream": "Intermittent stream reach",
-        "unknown": "Unknown"
+        "floodplain": {"label":"Floodplain (overflow/oxbow)"},
+        "forested": {"label":"Forested wetland"},
+        "herbaceous": {"label":"Herbaceous wetland"},
+        "open": {"label":"Open water"},
+        "peatland": {"label":"Peatland (acidic fen or bog)"},
+        "shrub": {"label":"Shrub wetland"},
+        "stream": {"label":"Intermittent stream reach"},
+        "unknown": {"label":"Unknown"}
     },
     "barrier_reason": {
-        "aerial": "Aerial photo estimate",
-        "field": "Field estimate",
-        "gis": "GIS",
-        "other": "Other"
+        "aerial": {"label":"Aerial photo estimate"},
+        "field": {"label":"Field estimate"},
+        "gis": {"label":"GIS"},
+        "other": {"label":"Other"}
     },
     "hydrology": {
-        "none": "No inlet/outlet",
-        "permanent": "Permanent inlet/outlet",
-        "temporary": "Temporary inlet/outlet",
-        "unknown": "Unknown"
+        "none": {"label":"No inlet/outlet"},
+        "permanent": {"label":"Permanent inlet/outlet"},
+        "temporary": {"label":"Temporary inlet/outlet"},
+        "unknown": {"label":"Unknown"}
     },
     "hydroperiod": {
-        "permanent": "Permanent",
-        "seasonal": "Seasonal",
-        "semi_permanent": "Semi-permanent",
-        "unknown": "Unknown"
+        "permanent": {"label":"Permanent"},
+        "seasonal": {"label":"Seasonal"},
+        "semi_permanent": {"label":"Semi-permanent"},
+        "unknown": {"label":"Unknown"}
     },
     "land_use": {
-        "forested_wetland": "Forested wetland",
-        "grassland": "Agricultural/grassland/meadow",
-        "marsh": "Emergent marsh/scrub-scrub wetland",
-        "other": "Other",
-        "residential": "Residential/commercial",
-        "upland_forest": "Upland forest"
+        "forested_wetland": {"label":"Forested wetland"},
+        "grassland": {"label":"Agricultural/grassland/meadow"},
+        "marsh": {"label":"Emergent marsh/scrub-scrub wetland"},
+        "other": {"label":"Other"},
+        "residential": {"label":"Residential/commercial"},
+        "upland_forest": {"label":"Upland forest"}
     },
     "landscape_setting": {
-        "pool_complex": "Pool part of pool complex",
-        "upload_depression": "Upload depression",
-        "wetland": "Pool part of larger wetland system",
-        "wildlife_corridor": "Pool part of wildlife corridor"
+        "pool_complex": {"label":"Pool part of pool complex"},
+        "upload_depression": {"label":"Upload depression"},
+        "wetland": {"label":"Pool part of larger wetland system"},
+        "wildlife_corridor": {"label":"Pool part of wildlife corridor"}
     },
     "methodology": {
-        "habitat_assessment": "Habitat Assessment",
-        "incidental": "Incidental (no methodology)",
-        "meander_survey": "Meander Survey",
-        "other": "Other"
+        "habitat_assessment": {"label":"Habitat Assessment"},
+        "incidental": {"label":"Incidental (no methodology)"},
+        "meander_survey": {"label":"Meander Survey"},
+        "other": {"label":"Other"}
     },
     "owner": {
-        "dcr": "DCR",
-        "other": "Other",
-        "town": "Town",
-        "trustees": "Trustees"
+        "dcr": {"label":"DCR"},
+        "other": {"label":"Other"},
+        "town": {"label":"Town"},
+        "trustees": {"label":"Trustees"}
     },
     "parent_material": {
-        "alluvium": "Alluvium",
-        "coastal": "Coastal marine sediments",
-        "dense_till": "Dense till",
-        "fluvial": "Glacial fluvial - outwash",
-        "loose_till": "Loose till",
-        "peat": "Peat"
+        "alluvium": {"label":"Alluvium"},
+        "coastal": {"label":"Coastal marine sediments"},
+        "dense_till": {"label":"Dense till"},
+        "fluvial": {"label":"Glacial fluvial - outwash"},
+        "loose_till": {"label":"Loose till"},
+        "peat": {"label":"Peat"}
     },
     "percent_range": {
-        "0": 0,
-        "33": "1 - 33%",
-        "67": "34 - 67%",
-        "100": "> 67%"
+        "0": {"label":0},
+        "33": {"label":"1 - 33%"},
+        "67": {"label":"34 - 67%"},
+        "100": {"label":"> 67%"}
     },
     "pool_origin": {
-        "depression": "Natural depression",
-        "human_made": "Human-made pool/ditch",
-        "other": "Other",
-        "unknown": "Unknown",
-        "wetland": "Created wetland/pool"
+        "depression": {"label":"Natural depression"},
+        "human_made": {"label":"Human-made pool/ditch"},
+        "other": {"label":"Other"},
+        "unknown": {"label":"Unknown"},
+        "wetland": {"label":"Created wetland/pool"}
     },
     "substrate": {
-        "mineral": "Mineral soil",
-        "organic": "Organic matter (peat/muck)",
-        "unknown": "Unknown"
+        "mineral": {"label":"Mineral soil"},
+        "organic": {"label":"Organic matter (peat/muck)"},
+        "unknown": {"label":"Unknown"}
     },
     "tree_species": {
-        "birch": "Birch",
-        "hickory": "Hickory",
-        "maple": "Maple",
-        "oak": "Oak",
-        "other": "Other",
-        "pine": "Pine"
+        "birch": {"label":"Birch"},
+        "hickory": {"label":"Hickory"},
+        "maple": {"label":"Maple"},
+        "oak": {"label":"Oak"},
+        "other": {"label":"Other"},
+        "pine": {"label":"Pine"}
     },
     "water_quality": {
-        "algal": "High algae content",
-        "clear": "Clear",
-        "tannic": "Tannic",
-        "turbid": "High turbidity",
-        "unknown": "Unknown"
+        "algal": {"label":"High algae content"},
+        "clear": {"label":"Clear"},
+        "tannic": {"label":"Tannic"},
+        "turbid": {"label":"High turbidity"},
+        "unknown": {"label":"Unknown"}
     },
     "weather": {
-        "clear": "Clear",
-        "overcast": "Overcast",
-        "rain": "Rain",
-        "snow": "Sleet/snow",
-        "sunny": "Sunny"
+        "clear": {"label":"Clear"},
+        "overcast": {"label":"Overcast"},
+        "rain": {"label":"Rain"},
+        "snow": {"label":"Sleet/snow"},
+        "sunny": {"label":"Sunny"}
     },
     "yes_no": {
-        "no": "No",
-        "yes": "Yes"
+        "no": {"label":"No"},
+        "yes": {"label":"Yes"}
     },
     "yes_no_unknown": {
-        "no": "No",
-        "unknown": "Unknown",
-        "yes": "Yes"
+        "no": {"label":"No"},
+        "unknown": {"label":"Unknown"},
+        "yes": {"label":"Yes"}
     }
 }

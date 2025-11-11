@@ -149,7 +149,8 @@
                         "hint": "Take a photo of the full pool if possible. Add special features if any. Take photo of disturbances, litter, and vandalism if encountered.",
                         "label": "Photo",
                         "name": "photo",
-                        "type": "image"
+                        "type": "image",
+                        "parameters":"max-pixels=1920"
                     }
                 ],
                 "type": "begin repeat"
@@ -561,7 +562,9 @@
                         "hint": "Take one photo per species recorded (for visual sightings).",
                         "label": "Photo",
                         "name": "photo",
-                        "type": "image"
+                        "type": "image",
+                        "parameters":"max-pixels=1920"
+
                     }
                 ],
                 "type": "begin repeat"
